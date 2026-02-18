@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Promise to You, Kumkum 🌙</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+      overflow-x: hidden;
+      color: #fff;
+    }
+
+    .moon {
+      position: fixed;
+      top: 40px;
+      right: 40px;
+      width: 120px;
+      height: 120px;
+      background: radial-gradient(circle, #fff, #ddd);
+      border-radius: 50%;
+      box-shadow: 0 0 40px rgba(255,255,255,0.8);
+    }
+
+    .star {
+      position: fixed;
+      width: 2px;
+      height: 2px;
+      background: white;
+      opacity: 0.8;
+      animation: twinkle 3s infinite ease-in-out;
+    }
+
+    @keyframes twinkle {
+      0%,100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+
+    .floating-heart {
+      position: fixed;
+      bottom: -20px;
+      font-size: 20px;
+      animation: floatUp linear forwards;
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    @keyframes floatUp {
+      to {
+        transform: translateY(-110vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 80px 20px 120px;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 10px;
+      animation: fadeIn 2s ease;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-bottom: 50px;
+      animation: fadeIn 3s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .promise-section {
+      display: none;
+      margin-top: 40px;
+    }
+
+    .promise-card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+      border-radius: 25px;
+      padding: 30px;
+      margin: 25px 0;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      animation: fadeIn 1.5s ease;
+    }
+
+    .promise-card h2 {
+      font-family: 'Playfair Display', serif;
+      margin-top: 0;
+    }
+
+    .promise-card p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-bottom: 0;
+    }
+
+    .reveal-btn {
+      margin-top: 40px;
+      padding: 18px 40px;
+      font-size: 1.15rem;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .reveal-btn:hover { transform: scale(1.08); }
+
+    .final-message {
+      margin-top: 70px;
+      font-size: 1.5rem;
+      font-family: 'Playfair Display', serif;
+      opacity: 0;
+      transition: opacity 2s ease;
+    }
+
+    .final-message.show { opacity: 1; }
+
+    footer {
+      position: fixed;
+      bottom: 10px;
+      width: 100%;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="moon"></div>
+
+  <div class="container">
+    <h1>Happy Promise Day, Kumkum 🤍</h1>
+    <div class="subtitle">Even under the same moon, my heart always finds you</div>
+
+    <button class="reveal-btn" onclick="showPromises()">My Promises to You 💌</button>
+
+    <div id="promises" class="promise-section">
+      <div class="promise-card">
+        <h2>🌙 My First Promise</h2>
+        <p>Kumkum,
+I promise to think of you in the smallest moments — when the sky changes color, when a song plays, when something reminds me of your smile. Even when I’m silent, you are always in my heart.</p>
+      </div>
+
+      <div class="promise-card">
+        <h2>🤍 My Second Promise</h2>
+        <p>I promise that distance will never make my love weaker. Every mile between us only teaches me how deeply I care for you and how badly I want a future where distance no longer exists.</p>
+      </div>
+
+      <div class="promise-card">
+        <h2>✨ My Third Promise</h2>
+        <p>I promise to be your safe place — where you can be tired, emotional, quiet, or overwhelmed… and still be loved exactly the same.</p>
+      </div>
+
+        <div class="promise-card">
+        <h2>🌌 My Fourth Promise</h2>
+        <p>I promise that every night before I sleep, my last thought will be you. And every morning, my first hope will be the day I finally get to hold you close and tightly.</p>
+      </div>
+
+      <div class="promise-card">
+        <h2>💞 My Fifth Promise</h2>
+        <p>I promise to choose you again and again — on easy days, on hard days, and on days when love requires patience instead of words.</p>
+      </div>
+
+      <div class="promise-card">
+        <h2>🌸 My Sixth Promise</h2>
+        <p>I promise to grow with you, not away from you. To become better for us, stronger for our love, and wiser because of you.</p>
+      </div>
+
+      <div class="promise-card">
+        <h2>🫶 My Seventh Promise</h2>
+        <p>I promise that my love for you isn’t temporary or convenient. It’s intentional. It’s steady. I want you as my Wife in the future.</p>
+      </div>
+
+      <div class="promise-card">
+        <h2>😘 My Thousandth Promise</h2>
+        <p>I promise that I will try to understand you more. mujhse itna gussa hojati ho. tum gussa hojati ho toh mujhe lagta hai mai tumhare liye thik nahi hu, ki tumhe hamesha hurt karta hu.</p>
+      </div>
+
+      <div id="final" class="final-message">
+        No matter how far apart we are…<br><br>
+        My heart belongs to you, always.<br><br>
+        — Yours, Sayan 💞
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Made with endless love by Sayan ✨
+  </footer>
+
+  <audio id="bgMusic" loop>
+    <source src="tum-hi-ho.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function showPromises() {
+      document.getElementById('promises').style.display = 'block';
+      document.getElementById('bgMusic').play();
+      burstHearts();
+    }
+
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('floating-heart');
+      heart.innerText = '❤️';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (4 + Math.random() * 4) + 's';
+      heart.style.fontSize = (16 + Math.random() * 24) + 'px';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 8000);
+    }
+
+    function burstHearts() {
+      for (let i = 0; i < 25; i++) {
+        setTimeout(createHeart, i * 120);
+      }
+    }
+
+    for (let i = 0; i < 60; i++) {
+      const star = document.createElement('div');
+      star.classList.add('star');
+      star.style.top = Math.random() * 100 + 'vh';
+      star.style.left = Math.random() * 100 + 'vw';
+      star.style.animationDelay = Math.random() * 3 + 's';
+      document.body.appendChild(star);
+    }
+
+    setInterval(createHeart, 1500);
+  </script>
+
+</body>
+</html>
